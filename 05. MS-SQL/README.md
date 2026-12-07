@@ -10,3 +10,5 @@
 - Indices and Data Aggregation
 - Functions and Stored Procedures
 - Triggers and Transactions
+
+![WeatherApp-SearchResultDark](https://mikegscoder.github.io/img/Common/SQL.jpg)
