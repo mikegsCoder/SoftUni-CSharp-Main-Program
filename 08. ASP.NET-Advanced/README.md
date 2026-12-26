@@ -13,3 +13,5 @@
 - SignalR
 - Azure, Deployment and CI
 - Blazor
+
+![WebDevelopment](https://mikegscoder.github.io/img/Common/WebDevelopment.jpg)
